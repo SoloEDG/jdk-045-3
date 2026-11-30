@@ -1,0 +1,5 @@
+services:
+  darkroom:
+    build: .
+    ports:
+      - "${CYANOTYPE_PORT:-8045}:80"
